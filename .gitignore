@@ -1,0 +1,28 @@
+# Build directory
+build/
+bin/
+lib/
+
+# CMake generated files
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+_deps/
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Executables
+PMP
